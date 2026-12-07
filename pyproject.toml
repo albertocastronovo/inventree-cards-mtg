@@ -1,0 +1,38 @@
+# Packaging for the inventree-cards-mtg InvenTree plugin.
+# Layout follows the InvenTree plugin creator template (https://github.com/inventree/plugin-creator).
+
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inventree-cards-mtg"
+description = "Catalogue Magic: The Gathering cards and sealed products in InvenTree (Scryfall search, Cardmarket 30-day average prices, easy moves between binders)"
+dynamic = ["version"]
+authors = [{ name = "albertocastronovo" }]
+readme = "README.md"
+license = "MIT"
+keywords = ["inventree", "plugin", "mtg", "magic the gathering", "scryfall", "cardmarket"]
+requires-python = ">=3.10"
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Framework :: InvenTree",
+]
+
+[project.entry-points."inventree_plugins"]
+CardsMTG = "inventree_cards_mtg.core:CardsMTGPlugin"
+
+[tool.setuptools.packages.find]
+where = [""]
+include = ["inventree_cards_mtg*"]
+
+[tool.setuptools.package-data]
+inventree_cards_mtg = ["static/**/*", "tests/fixtures/*.json"]
+
+[tool.setuptools.dynamic]
+version = { attr = "inventree_cards_mtg.PLUGIN_VERSION" }
+
+[tool.ruff]
+src = ["inventree_cards_mtg"]

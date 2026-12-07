@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# Frontend
+frontend/node_modules/
+*.tsbuildinfo
+
+# Local tool settings
+.claude/settings.local.json
+
+# Note: inventree_cards_mtg/static/ (the compiled frontend) IS committed,
+# so the plugin can be pip-installed without Node.js.

@@ -1,0 +1,656 @@
+{
+ "object": "list",
+ "has_more": false,
+ "data": [
+  {
+   "object": "card",
+   "id": "a050f085-dc6a-4715-8cd3-33daf3e27bfc",
+   "oracle_id": "4457ed35-7c10-48c8-9776-456485fdf070",
+   "multiverse_ids": [],
+   "tcgplayer_id": 714059,
+   "cardmarket_id": 905721,
+   "name": "Lightning Bolt",
+   "lang": "en",
+   "released_at": "2026-08-31",
+   "uri": "https://api.scryfall.com/cards/a050f085-dc6a-4715-8cd3-33daf3e27bfc",
+   "scryfall_uri": "https://scryfall.com/card/sld/2579/lightning-bolt?utm_source=api",
+   "layout": "normal",
+   "highres_image": true,
+   "image_status": "highres_scan",
+   "image_updated_at": "2026-09-01T10:30:22Z",
+   "image_uris": {
+    "small": "https://cards.scryfall.io/small/front/a/0/a050f085-dc6a-4715-8cd3-33daf3e27bfc.jpg?1788258622",
+    "normal": "https://cards.scryfall.io/normal/front/a/0/a050f085-dc6a-4715-8cd3-33daf3e27bfc.jpg?1788258622",
+    "large": "https://cards.scryfall.io/large/front/a/0/a050f085-dc6a-4715-8cd3-33daf3e27bfc.jpg?1788258622",
+    "png": "https://cards.scryfall.io/png/front/a/0/a050f085-dc6a-4715-8cd3-33daf3e27bfc.png?1788258622",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/a/0/a050f085-dc6a-4715-8cd3-33daf3e27bfc.jpg?1788258622",
+    "border_crop": "https://cards.scryfall.io/border_crop/front/a/0/a050f085-dc6a-4715-8cd3-33daf3e27bfc.jpg?1788258622",
+    "thumb": "https://cards.scryfall.io/thumb/front/a/0/a050f085-dc6a-4715-8cd3-33daf3e27bfc.webp?1788258622",
+    "grid": "https://cards.scryfall.io/grid/front/a/0/a050f085-dc6a-4715-8cd3-33daf3e27bfc.webp?1788258622",
+    "display": "https://cards.scryfall.io/display/front/a/0/a050f085-dc6a-4715-8cd3-33daf3e27bfc.webp?1788258622",
+    "art": "https://cards.scryfall.io/art/front/a/0/a050f085-dc6a-4715-8cd3-33daf3e27bfc.webp?1788258622",
+    "crop": "https://cards.scryfall.io/crop/front/a/0/a050f085-dc6a-4715-8cd3-33daf3e27bfc.webp?1788258622",
+    "jpeg": "https://cards.scryfall.io/normal/front/a/0/a050f085-dc6a-4715-8cd3-33daf3e27bfc.jpg?1788258622"
+   },
+   "mana_cost": "{R}",
+   "cmc": 1.0,
+   "type_line": "Instant",
+   "oracle_text": "Lightning Bolt deals 3 damage to any target.",
+   "colors": [
+    "R"
+   ],
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [],
+   "all_parts": [
+    {
+     "object": "related_card",
+     "id": "a050f085-dc6a-4715-8cd3-33daf3e27bfc",
+     "component": "combo_piece",
+     "name": "Lightning Bolt",
+     "type_line": "Instant",
+     "uri": "https://api.scryfall.com/cards/a050f085-dc6a-4715-8cd3-33daf3e27bfc"
+    },
+    {
+     "object": "related_card",
+     "id": "4f095067-cf24-4061-8626-dc68a66a0b36",
+     "component": "combo_piece",
+     "name": "Toralf's Disciple",
+     "type_line": "Creature — Human Warrior",
+     "uri": "https://api.scryfall.com/cards/4f095067-cf24-4061-8626-dc68a66a0b36"
+    },
+    {
+     "object": "related_card",
+     "id": "69b51576-532b-450e-a8bf-0482cac04618",
+     "component": "combo_piece",
+     "name": "Thayan Evokers",
+     "type_line": "Creature — Human Wizard",
+     "uri": "https://api.scryfall.com/cards/69b51576-532b-450e-a8bf-0482cac04618"
+    },
+    {
+     "object": "related_card",
+     "id": "618806ea-7ea8-4cfb-a8c1-c3defa34e7dd",
+     "component": "combo_piece",
+     "name": "Indris, the Hydrostatic Surge",
+     "type_line": "Legendary Creature — Otter Incarnation",
+     "uri": "https://api.scryfall.com/cards/618806ea-7ea8-4cfb-a8c1-c3defa34e7dd"
+    }
+   ],
+   "legalities": {
+    "standard": "not_legal",
+    "future": "not_legal",
+    "historic": "banned",
+    "timeless": "legal",
+    "gladiator": "legal",
+    "pioneer": "not_legal",
+    "modern": "legal",
+    "legacy": "legal",
+    "pauper": "legal",
+    "vintage": "legal",
+    "penny": "not_legal",
+    "commander": "legal",
+    "oathbreaker": "legal",
+    "standardbrawl": "not_legal",
+    "brawl": "legal",
+    "competitivebrawl": "legal",
+    "alchemy": "not_legal",
+    "paupercommander": "legal",
+    "duel": "legal",
+    "oldschool": "not_legal",
+    "premodern": "legal",
+    "predh": "legal",
+    "tlr": "legal"
+   },
+   "games": [
+    "paper"
+   ],
+   "reserved": false,
+   "game_changer": false,
+   "foil": true,
+   "nonfoil": true,
+   "finishes": [
+    "nonfoil",
+    "foil"
+   ],
+   "oversized": false,
+   "promo": false,
+   "reprint": true,
+   "variation": false,
+   "set_id": "4d92a8a7-ccb0-437d-abdc-9d70fc5ed672",
+   "set": "sld",
+   "set_name": "Secret Lair Drop",
+   "set_type": "box",
+   "set_uri": "https://api.scryfall.com/sets/4d92a8a7-ccb0-437d-abdc-9d70fc5ed672",
+   "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Asld&unique=prints",
+   "scryfall_set_uri": "https://scryfall.com/sets/sld?utm_source=api",
+   "rulings_uri": "https://api.scryfall.com/cards/a050f085-dc6a-4715-8cd3-33daf3e27bfc/rulings",
+   "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3A4457ed35-7c10-48c8-9776-456485fdf070&unique=prints",
+   "collector_number": "2579",
+   "digital": false,
+   "rarity": "rare",
+   "flavor_text": "While Throg may be small in stature, his power is mighty nonetheless.",
+   "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
+   "artist": "Jessica Fong",
+   "artist_ids": [
+    "8c8ef7c7-ea98-4ec9-8ea7-5ed6d0357700"
+   ],
+   "illustration_id": "11ec987b-2133-44fc-bf22-eda9ff83286f",
+   "border_color": "borderless",
+   "frame": "2015",
+   "frame_effects": [
+    "inverted"
+   ],
+   "security_stamp": "oval",
+   "full_art": false,
+   "textless": false,
+   "booster": false,
+   "story_spotlight": false,
+   "promo_types": [
+    "universesbeyond"
+   ],
+   "edhrec_rank": 161,
+   "prices": {
+    "usd": "4.07",
+    "usd_foil": "4.69",
+    "usd_etched": null,
+    "eur": "5.94",
+    "eur_foil": "6.02",
+    "tix": null
+   },
+   "related_uris": {
+    "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DLightning%2BBolt",
+    "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DLightning%2BBolt",
+    "edhrec": "https://edhrec.com/route/?cc=Lightning+Bolt"
+   },
+   "purchase_uris": {
+    "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F714059%3Fpage%3D1",
+    "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=905721&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+    "cardhoarder": "https://www.cardhoarder.com/cards?affiliate_id=scryfall&data%5Bsearch%5D=Lightning+Bolt&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+   }
+  },
+  {
+   "object": "card",
+   "id": "132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2",
+   "oracle_id": "4457ed35-7c10-48c8-9776-456485fdf070",
+   "multiverse_ids": [],
+   "tcgplayer_id": 727964,
+   "cardmarket_id": 918135,
+   "name": "Lightning Bolt",
+   "lang": "en",
+   "released_at": "2026-10-19",
+   "uri": "https://api.scryfall.com/cards/132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2",
+   "scryfall_uri": "https://scryfall.com/card/plst/CLB-187/lightning-bolt?utm_source=api",
+   "layout": "normal",
+   "highres_image": true,
+   "image_status": "highres_scan",
+   "image_updated_at": "2026-08-25T17:13:53Z",
+   "image_uris": {
+    "small": "https://cards.scryfall.io/small/front/1/3/132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2.jpg?1787678033",
+    "normal": "https://cards.scryfall.io/normal/front/1/3/132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2.jpg?1787678033",
+    "large": "https://cards.scryfall.io/large/front/1/3/132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2.jpg?1787678033",
+    "png": "https://cards.scryfall.io/png/front/1/3/132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2.png?1787678033",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/1/3/132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2.jpg?1787678033",
+    "border_crop": "https://cards.scryfall.io/border_crop/front/1/3/132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2.jpg?1787678033",
+    "thumb": "https://cards.scryfall.io/thumb/front/1/3/132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2.webp?1787678033",
+    "grid": "https://cards.scryfall.io/grid/front/1/3/132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2.webp?1787678033",
+    "display": "https://cards.scryfall.io/display/front/1/3/132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2.webp?1787678033",
+    "art": "https://cards.scryfall.io/art/front/1/3/132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2.webp?1787678033",
+    "crop": "https://cards.scryfall.io/crop/front/1/3/132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2.webp?1787678033",
+    "jpeg": "https://cards.scryfall.io/normal/front/1/3/132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2.jpg?1787678033"
+   },
+   "mana_cost": "{R}",
+   "cmc": 1.0,
+   "type_line": "Instant",
+   "oracle_text": "Lightning Bolt deals 3 damage to any target.",
+   "colors": [
+    "R"
+   ],
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [],
+   "all_parts": [
+    {
+     "object": "related_card",
+     "id": "132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2",
+     "component": "combo_piece",
+     "name": "Lightning Bolt",
+     "type_line": "Instant",
+     "uri": "https://api.scryfall.com/cards/132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2"
+    },
+    {
+     "object": "related_card",
+     "id": "4f095067-cf24-4061-8626-dc68a66a0b36",
+     "component": "combo_piece",
+     "name": "Toralf's Disciple",
+     "type_line": "Creature — Human Warrior",
+     "uri": "https://api.scryfall.com/cards/4f095067-cf24-4061-8626-dc68a66a0b36"
+    },
+    {
+     "object": "related_card",
+     "id": "69b51576-532b-450e-a8bf-0482cac04618",
+     "component": "combo_piece",
+     "name": "Thayan Evokers",
+     "type_line": "Creature — Human Wizard",
+     "uri": "https://api.scryfall.com/cards/69b51576-532b-450e-a8bf-0482cac04618"
+    },
+    {
+     "object": "related_card",
+     "id": "618806ea-7ea8-4cfb-a8c1-c3defa34e7dd",
+     "component": "combo_piece",
+     "name": "Indris, the Hydrostatic Surge",
+     "type_line": "Legendary Creature — Otter Incarnation",
+     "uri": "https://api.scryfall.com/cards/618806ea-7ea8-4cfb-a8c1-c3defa34e7dd"
+    }
+   ],
+   "legalities": {
+    "standard": "not_legal",
+    "future": "not_legal",
+    "historic": "banned",
+    "timeless": "legal",
+    "gladiator": "legal",
+    "pioneer": "not_legal",
+    "modern": "legal",
+    "legacy": "legal",
+    "pauper": "legal",
+    "vintage": "legal",
+    "penny": "not_legal",
+    "commander": "legal",
+    "oathbreaker": "legal",
+    "standardbrawl": "not_legal",
+    "brawl": "legal",
+    "competitivebrawl": "legal",
+    "alchemy": "not_legal",
+    "paupercommander": "legal",
+    "duel": "legal",
+    "oldschool": "not_legal",
+    "premodern": "legal",
+    "predh": "legal",
+    "tlr": "legal"
+   },
+   "games": [
+    "paper"
+   ],
+   "reserved": false,
+   "game_changer": false,
+   "foil": false,
+   "nonfoil": true,
+   "finishes": [
+    "nonfoil"
+   ],
+   "oversized": false,
+   "promo": false,
+   "reprint": true,
+   "variation": false,
+   "set_id": "67e47ba2-b019-4181-9005-fe9fc021de44",
+   "set": "plst",
+   "set_name": "The List",
+   "set_type": "masters",
+   "set_uri": "https://api.scryfall.com/sets/67e47ba2-b019-4181-9005-fe9fc021de44",
+   "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Aplst&unique=prints",
+   "scryfall_set_uri": "https://scryfall.com/sets/plst?utm_source=api",
+   "rulings_uri": "https://api.scryfall.com/cards/132dc07f-74e2-4bd7-bdb1-4f5d5253c7f2/rulings",
+   "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3A4457ed35-7c10-48c8-9776-456485fdf070&unique=prints",
+   "collector_number": "CLB-187",
+   "digital": false,
+   "rarity": "common",
+   "flavor_text": "\"Hasn't she heard of knocking?!\"\n—Snerd, Flaming Fist guard",
+   "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
+   "artist": "Irina Nordsol",
+   "artist_ids": [
+    "1e4cb52d-476e-4c68-ac87-2e620aede6d4"
+   ],
+   "illustration_id": "73196e32-eb76-45b3-a1f9-e4cbc08cd779",
+   "border_color": "black",
+   "frame": "2015",
+   "full_art": false,
+   "textless": false,
+   "booster": true,
+   "story_spotlight": false,
+   "edhrec_rank": 161,
+   "prices": {
+    "usd": "0.62",
+    "usd_foil": null,
+    "usd_etched": null,
+    "eur": "1.41",
+    "eur_foil": null,
+    "tix": null
+   },
+   "related_uris": {
+    "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DLightning%2BBolt",
+    "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DLightning%2BBolt",
+    "edhrec": "https://edhrec.com/route/?cc=Lightning+Bolt"
+   },
+   "purchase_uris": {
+    "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F727964%3Fpage%3D1",
+    "cardmarket": "https://www.cardmarket.com/en/Magic/Products?idProduct=918135&referrer=scryfall&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+    "cardhoarder": "https://www.cardhoarder.com/cards?affiliate_id=scryfall&data%5Bsearch%5D=Lightning+Bolt&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+   }
+  },
+  {
+   "object": "card",
+   "id": "35187d28-3d8c-4120-8421-f5b1cb7c76b5",
+   "oracle_id": "4457ed35-7c10-48c8-9776-456485fdf070",
+   "multiverse_ids": [],
+   "tcgplayer_id": 725375,
+   "name": "Lightning Bolt",
+   "lang": "en",
+   "released_at": "2026-11-02",
+   "uri": "https://api.scryfall.com/cards/35187d28-3d8c-4120-8421-f5b1cb7c76b5",
+   "scryfall_uri": "https://scryfall.com/card/slc/114/lightning-bolt?utm_source=api",
+   "layout": "normal",
+   "highres_image": true,
+   "image_status": "highres_scan",
+   "image_updated_at": "2026-11-14T01:05:11Z",
+   "image_uris": {
+    "small": "https://cards.scryfall.io/small/front/3/5/35187d28-3d8c-4120-8421-f5b1cb7c76b5.jpg?1794618311",
+    "normal": "https://cards.scryfall.io/normal/front/3/5/35187d28-3d8c-4120-8421-f5b1cb7c76b5.jpg?1794618311",
+    "large": "https://cards.scryfall.io/large/front/3/5/35187d28-3d8c-4120-8421-f5b1cb7c76b5.jpg?1794618311",
+    "png": "https://cards.scryfall.io/png/front/3/5/35187d28-3d8c-4120-8421-f5b1cb7c76b5.png?1794618311",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/3/5/35187d28-3d8c-4120-8421-f5b1cb7c76b5.jpg?1794618311",
+    "border_crop": "https://cards.scryfall.io/border_crop/front/3/5/35187d28-3d8c-4120-8421-f5b1cb7c76b5.jpg?1794618311",
+    "thumb": "https://cards.scryfall.io/thumb/front/3/5/35187d28-3d8c-4120-8421-f5b1cb7c76b5.webp?1794618311",
+    "grid": "https://cards.scryfall.io/grid/front/3/5/35187d28-3d8c-4120-8421-f5b1cb7c76b5.webp?1794618311",
+    "display": "https://cards.scryfall.io/display/front/3/5/35187d28-3d8c-4120-8421-f5b1cb7c76b5.webp?1794618311",
+    "art": "https://cards.scryfall.io/art/front/3/5/35187d28-3d8c-4120-8421-f5b1cb7c76b5.webp?1794618311",
+    "crop": "https://cards.scryfall.io/crop/front/3/5/35187d28-3d8c-4120-8421-f5b1cb7c76b5.webp?1794618311",
+    "jpeg": "https://cards.scryfall.io/normal/front/3/5/35187d28-3d8c-4120-8421-f5b1cb7c76b5.jpg?1794618311"
+   },
+   "mana_cost": "{R}",
+   "cmc": 1.0,
+   "type_line": "Instant",
+   "oracle_text": "Lightning Bolt deals 3 damage to any target.",
+   "colors": [
+    "R"
+   ],
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [],
+   "all_parts": [
+    {
+     "object": "related_card",
+     "id": "35187d28-3d8c-4120-8421-f5b1cb7c76b5",
+     "component": "combo_piece",
+     "name": "Lightning Bolt",
+     "type_line": "Instant",
+     "uri": "https://api.scryfall.com/cards/35187d28-3d8c-4120-8421-f5b1cb7c76b5"
+    },
+    {
+     "object": "related_card",
+     "id": "4f095067-cf24-4061-8626-dc68a66a0b36",
+     "component": "combo_piece",
+     "name": "Toralf's Disciple",
+     "type_line": "Creature — Human Warrior",
+     "uri": "https://api.scryfall.com/cards/4f095067-cf24-4061-8626-dc68a66a0b36"
+    },
+    {
+     "object": "related_card",
+     "id": "69b51576-532b-450e-a8bf-0482cac04618",
+     "component": "combo_piece",
+     "name": "Thayan Evokers",
+     "type_line": "Creature — Human Wizard",
+     "uri": "https://api.scryfall.com/cards/69b51576-532b-450e-a8bf-0482cac04618"
+    },
+    {
+     "object": "related_card",
+     "id": "618806ea-7ea8-4cfb-a8c1-c3defa34e7dd",
+     "component": "combo_piece",
+     "name": "Indris, the Hydrostatic Surge",
+     "type_line": "Legendary Creature — Otter Incarnation",
+     "uri": "https://api.scryfall.com/cards/618806ea-7ea8-4cfb-a8c1-c3defa34e7dd"
+    }
+   ],
+   "legalities": {
+    "standard": "not_legal",
+    "future": "not_legal",
+    "historic": "banned",
+    "timeless": "legal",
+    "gladiator": "legal",
+    "pioneer": "not_legal",
+    "modern": "legal",
+    "legacy": "legal",
+    "pauper": "legal",
+    "vintage": "legal",
+    "penny": "not_legal",
+    "commander": "legal",
+    "oathbreaker": "legal",
+    "standardbrawl": "not_legal",
+    "brawl": "legal",
+    "competitivebrawl": "legal",
+    "alchemy": "not_legal",
+    "paupercommander": "legal",
+    "duel": "legal",
+    "oldschool": "not_legal",
+    "premodern": "legal",
+    "predh": "legal",
+    "tlr": "legal"
+   },
+   "games": [
+    "paper"
+   ],
+   "reserved": false,
+   "game_changer": false,
+   "foil": true,
+   "nonfoil": false,
+   "finishes": [
+    "foil"
+   ],
+   "oversized": false,
+   "promo": false,
+   "reprint": true,
+   "variation": false,
+   "set_id": "8224dce1-ca9c-45af-ac77-78bfc6042ae2",
+   "set": "slc",
+   "set_name": "Secret Lair Countdown",
+   "set_type": "box",
+   "set_uri": "https://api.scryfall.com/sets/8224dce1-ca9c-45af-ac77-78bfc6042ae2",
+   "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Aslc&unique=prints",
+   "scryfall_set_uri": "https://scryfall.com/sets/slc?utm_source=api",
+   "rulings_uri": "https://api.scryfall.com/cards/35187d28-3d8c-4120-8421-f5b1cb7c76b5/rulings",
+   "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3A4457ed35-7c10-48c8-9776-456485fdf070&unique=prints",
+   "collector_number": "114",
+   "digital": false,
+   "rarity": "rare",
+   "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
+   "artist": "Taurin Clarke",
+   "artist_ids": [
+    "2926b954-0985-4306-9fca-3b48e32fad64"
+   ],
+   "illustration_id": "0567e4b7-61a8-4034-b380-1add7b7b72cc",
+   "border_color": "borderless",
+   "frame": "2015",
+   "security_stamp": "oval",
+   "full_art": true,
+   "textless": false,
+   "booster": false,
+   "story_spotlight": false,
+   "promo_types": [
+    "surgefoil",
+    "universesbeyond"
+   ],
+   "edhrec_rank": 161,
+   "prices": {
+    "usd": null,
+    "usd_foil": "31.76",
+    "usd_etched": null,
+    "eur": null,
+    "eur_foil": null,
+    "tix": null
+   },
+   "related_uris": {
+    "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DLightning%2BBolt",
+    "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DLightning%2BBolt",
+    "edhrec": "https://edhrec.com/route/?cc=Lightning+Bolt"
+   },
+   "purchase_uris": {
+    "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F725375%3Fpage%3D1",
+    "cardmarket": "https://www.cardmarket.com/en/Magic/Products/Search?referrer=scryfall&searchString=Lightning+Bolt&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+    "cardhoarder": "https://www.cardhoarder.com/cards?affiliate_id=scryfall&data%5Bsearch%5D=Lightning+Bolt&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+   }
+  },
+  {
+   "object": "card",
+   "id": "bba5ea18-4e58-42a8-b613-2178706476a6",
+   "oracle_id": "4457ed35-7c10-48c8-9776-456485fdf070",
+   "multiverse_ids": [],
+   "tcgplayer_id": 725374,
+   "name": "Lightning Bolt",
+   "lang": "en",
+   "released_at": "2026-11-02",
+   "uri": "https://api.scryfall.com/cards/bba5ea18-4e58-42a8-b613-2178706476a6",
+   "scryfall_uri": "https://scryfall.com/card/slc/83/lightning-bolt?utm_source=api",
+   "layout": "normal",
+   "highres_image": true,
+   "image_status": "highres_scan",
+   "image_updated_at": "2026-10-16T13:13:48Z",
+   "image_uris": {
+    "small": "https://cards.scryfall.io/small/front/b/b/bba5ea18-4e58-42a8-b613-2178706476a6.jpg?1792156428",
+    "normal": "https://cards.scryfall.io/normal/front/b/b/bba5ea18-4e58-42a8-b613-2178706476a6.jpg?1792156428",
+    "large": "https://cards.scryfall.io/large/front/b/b/bba5ea18-4e58-42a8-b613-2178706476a6.jpg?1792156428",
+    "png": "https://cards.scryfall.io/png/front/b/b/bba5ea18-4e58-42a8-b613-2178706476a6.png?1792156428",
+    "art_crop": "https://cards.scryfall.io/art_crop/front/b/b/bba5ea18-4e58-42a8-b613-2178706476a6.jpg?1792156428",
+    "border_crop": "https://cards.scryfall.io/border_crop/front/b/b/bba5ea18-4e58-42a8-b613-2178706476a6.jpg?1792156428",
+    "thumb": "https://cards.scryfall.io/thumb/front/b/b/bba5ea18-4e58-42a8-b613-2178706476a6.webp?1792156428",
+    "grid": "https://cards.scryfall.io/grid/front/b/b/bba5ea18-4e58-42a8-b613-2178706476a6.webp?1792156428",
+    "display": "https://cards.scryfall.io/display/front/b/b/bba5ea18-4e58-42a8-b613-2178706476a6.webp?1792156428",
+    "art": "https://cards.scryfall.io/art/front/b/b/bba5ea18-4e58-42a8-b613-2178706476a6.webp?1792156428",
+    "crop": "https://cards.scryfall.io/crop/front/b/b/bba5ea18-4e58-42a8-b613-2178706476a6.webp?1792156428",
+    "jpeg": "https://cards.scryfall.io/normal/front/b/b/bba5ea18-4e58-42a8-b613-2178706476a6.jpg?1792156428"
+   },
+   "mana_cost": "{R}",
+   "cmc": 1.0,
+   "type_line": "Instant",
+   "oracle_text": "Lightning Bolt deals 3 damage to any target.",
+   "colors": [
+    "R"
+   ],
+   "color_identity": [
+    "R"
+   ],
+   "keywords": [],
+   "all_parts": [
+    {
+     "object": "related_card",
+     "id": "35187d28-3d8c-4120-8421-f5b1cb7c76b5",
+     "component": "combo_piece",
+     "name": "Lightning Bolt",
+     "type_line": "Instant",
+     "uri": "https://api.scryfall.com/cards/35187d28-3d8c-4120-8421-f5b1cb7c76b5"
+    },
+    {
+     "object": "related_card",
+     "id": "4f095067-cf24-4061-8626-dc68a66a0b36",
+     "component": "combo_piece",
+     "name": "Toralf's Disciple",
+     "type_line": "Creature — Human Warrior",
+     "uri": "https://api.scryfall.com/cards/4f095067-cf24-4061-8626-dc68a66a0b36"
+    },
+    {
+     "object": "related_card",
+     "id": "69b51576-532b-450e-a8bf-0482cac04618",
+     "component": "combo_piece",
+     "name": "Thayan Evokers",
+     "type_line": "Creature — Human Wizard",
+     "uri": "https://api.scryfall.com/cards/69b51576-532b-450e-a8bf-0482cac04618"
+    },
+    {
+     "object": "related_card",
+     "id": "618806ea-7ea8-4cfb-a8c1-c3defa34e7dd",
+     "component": "combo_piece",
+     "name": "Indris, the Hydrostatic Surge",
+     "type_line": "Legendary Creature — Otter Incarnation",
+     "uri": "https://api.scryfall.com/cards/618806ea-7ea8-4cfb-a8c1-c3defa34e7dd"
+    }
+   ],
+   "legalities": {
+    "standard": "not_legal",
+    "future": "not_legal",
+    "historic": "banned",
+    "timeless": "legal",
+    "gladiator": "legal",
+    "pioneer": "not_legal",
+    "modern": "legal",
+    "legacy": "legal",
+    "pauper": "legal",
+    "vintage": "legal",
+    "penny": "not_legal",
+    "commander": "legal",
+    "oathbreaker": "legal",
+    "standardbrawl": "not_legal",
+    "brawl": "legal",
+    "competitivebrawl": "legal",
+    "alchemy": "not_legal",
+    "paupercommander": "legal",
+    "duel": "legal",
+    "oldschool": "not_legal",
+    "premodern": "legal",
+    "predh": "legal",
+    "tlr": "legal"
+   },
+   "games": [
+    "paper"
+   ],
+   "reserved": false,
+   "game_changer": false,
+   "foil": true,
+   "nonfoil": true,
+   "finishes": [
+    "nonfoil",
+    "foil"
+   ],
+   "oversized": false,
+   "promo": false,
+   "reprint": true,
+   "variation": false,
+   "set_id": "8224dce1-ca9c-45af-ac77-78bfc6042ae2",
+   "set": "slc",
+   "set_name": "Secret Lair Countdown",
+   "set_type": "box",
+   "set_uri": "https://api.scryfall.com/sets/8224dce1-ca9c-45af-ac77-78bfc6042ae2",
+   "set_search_uri": "https://api.scryfall.com/cards/search?order=set&q=e%3Aslc&unique=prints",
+   "scryfall_set_uri": "https://scryfall.com/sets/slc?utm_source=api",
+   "rulings_uri": "https://api.scryfall.com/cards/bba5ea18-4e58-42a8-b613-2178706476a6/rulings",
+   "prints_search_uri": "https://api.scryfall.com/cards/search?order=released&q=oracleid%3A4457ed35-7c10-48c8-9776-456485fdf070&unique=prints",
+   "collector_number": "83",
+   "digital": false,
+   "rarity": "rare",
+   "card_back_id": "0aeebaf5-8c7d-4636-9e82-8c27447861f7",
+   "artist": "Taurin Clarke",
+   "artist_ids": [
+    "2926b954-0985-4306-9fca-3b48e32fad64"
+   ],
+   "illustration_id": "0567e4b7-61a8-4034-b380-1add7b7b72cc",
+   "border_color": "borderless",
+   "frame": "2015",
+   "security_stamp": "oval",
+   "full_art": true,
+   "textless": false,
+   "booster": false,
+   "story_spotlight": false,
+   "promo_types": [
+    "universesbeyond"
+   ],
+   "edhrec_rank": 161,
+   "prices": {
+    "usd": "2.66",
+    "usd_foil": "5.87",
+    "usd_etched": null,
+    "eur": null,
+    "eur_foil": null,
+    "tix": null
+   },
+   "related_uris": {
+    "tcgplayer_infinite_articles": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Farticles&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Farticles%3FproductLineName%3Dmagic%26q%3DLightning%2BBolt",
+    "tcgplayer_infinite_decks": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&trafcat=tcgplayer.com%2Fsearch%2Fdecks&u=https%3A%2F%2Fwww.tcgplayer.com%2Fsearch%2Fdecks%3FproductLineName%3Dmagic%26q%3DLightning%2BBolt",
+    "edhrec": "https://edhrec.com/route/?cc=Lightning+Bolt"
+   },
+   "purchase_uris": {
+    "tcgplayer": "https://partner.tcgplayer.com/c/4931599/1830156/21018?subId1=api&u=https%3A%2F%2Fwww.tcgplayer.com%2Fproduct%2F725374%3Fpage%3D1",
+    "cardmarket": "https://www.cardmarket.com/en/Magic/Products/Search?referrer=scryfall&searchString=Lightning+Bolt&utm_campaign=card_prices&utm_medium=text&utm_source=scryfall",
+    "cardhoarder": "https://www.cardhoarder.com/cards?affiliate_id=scryfall&data%5Bsearch%5D=Lightning+Bolt&ref=card-profile&utm_campaign=affiliate&utm_medium=card&utm_source=scryfall"
+   }
+  }
+ ]
+}

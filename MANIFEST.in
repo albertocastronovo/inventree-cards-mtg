@@ -1,0 +1,2 @@
+recursive-include inventree_cards_mtg/static *
+recursive-include inventree_cards_mtg/tests/fixtures *.json

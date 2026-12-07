@@ -1,0 +1,51 @@
+{
+  "_IconArrowRight-CdVPJAMM.js": {
+    "file": "assets/IconArrowRight-CdVPJAMM.js",
+    "name": "IconArrowRight",
+    "imports": [
+      "_components-Dwa_wTGV.js"
+    ]
+  },
+  "_IconTrash-C95EZ2sS.js": {
+    "file": "assets/IconTrash-C95EZ2sS.js",
+    "name": "IconTrash",
+    "imports": [
+      "_components-Dwa_wTGV.js"
+    ]
+  },
+  "_components-Dwa_wTGV.js": {
+    "file": "assets/components-Dwa_wTGV.js",
+    "name": "components"
+  },
+  "src/AddCardsPage.tsx": {
+    "file": "AddCardsPage-B8NLuhfr.js",
+    "name": "AddCardsPage",
+    "src": "src/AddCardsPage.tsx",
+    "isEntry": true,
+    "imports": [
+      "_components-Dwa_wTGV.js",
+      "_IconTrash-C95EZ2sS.js"
+    ]
+  },
+  "src/LocationPanel.tsx": {
+    "file": "LocationPanel-BuLNP8pD.js",
+    "name": "LocationPanel",
+    "src": "src/LocationPanel.tsx",
+    "isEntry": true,
+    "imports": [
+      "_components-Dwa_wTGV.js",
+      "_IconArrowRight-CdVPJAMM.js"
+    ]
+  },
+  "src/MoveCardsPage.tsx": {
+    "file": "MoveCardsPage-Bh3i_i3H.js",
+    "name": "MoveCardsPage",
+    "src": "src/MoveCardsPage.tsx",
+    "isEntry": true,
+    "imports": [
+      "_components-Dwa_wTGV.js",
+      "_IconTrash-C95EZ2sS.js",
+      "_IconArrowRight-CdVPJAMM.js"
+    ]
+  }
+}
